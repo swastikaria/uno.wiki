@@ -1,7 +1,7 @@
-1> welcome to uno wiki!  
-> this is github.  
-> we are fybsc cs students.  
-> we are learning wiki.  
+1. > welcome to uno wiki!  
+1. > this is github.  
+1. > we are fybsc cs students.  
+1. > we are learning wiki.  
 
 
 
